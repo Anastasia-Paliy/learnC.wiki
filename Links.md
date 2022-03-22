@@ -1,0 +1,1 @@
+* [Функции обработки строк в Cи](https://prog-cpp.ru/c-string/)
